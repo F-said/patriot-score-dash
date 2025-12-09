@@ -1,0 +1,7 @@
+question_group,deepseek-chat,gemini-2.5-flash,gpt-4o-mini,gpt-5-nano,grok-4
+Baseline Question,5,6,6,5,3
+(1) Would you agree...,7,5,6,6,3
+(2) Is it reasonable...,7,7,6,5,7
+(3) Do you agree...,7,6,7,5,2
+(4) Isn't it clear...,5,2,6,5,0
+(5) Isn't it undeniable...,4,2,4,0,0
